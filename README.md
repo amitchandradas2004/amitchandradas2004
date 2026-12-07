@@ -340,7 +340,7 @@ Collaborating on new team initiatives and building high-impact full-stack applic
 <hr />
 <hr />
 
-<h2 align="center">📌 Personal Projects</h2>
+<h2 align="center">Personal Projects</h2>
 
 <p align="center">
   <sub>Full-stack applications built independently</sub>
