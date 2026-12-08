@@ -39,7 +39,7 @@
   <tr>
     <td width="50%" valign="top">
       💻&nbsp;&nbsp;<b>Stack</b><br/>
-      <sub>Next.js, React, Node.js, Express & MongoDB — focused on clean UI, solid auth flows, and scalable architecture</sub>
+      <sub>Next.js, React, Node.js, Typescript , Express & MongoDB — focused on clean UI, solid auth flows, and scalable architecture</sub>
     </td>
     <td width="50%" valign="top">
       🔭&nbsp;&nbsp;<b>Currently Building</b><br/>
